@@ -1,0 +1,923 @@
+/* =========================================================
+   Вариант 4: SPACE ADVENTURE / VIOLET & SILVER
+   Меняется только стиль, HTML остаётся без изменений
+   ========================================================= */
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&display=swap");
+
+/* ==========================================================
+      1. Переменные тем
+      ========================================================== */
+
+:root {
+  --primary: #2f1673;
+  --accent: #3d2090;
+  --bright: #c9b6ff;
+  --background: #bdb6da;
+  --surface: #aca4ce;
+  --panel: #d3cee9;
+  --text: #17122e;
+  --text-light: #2c254b;
+  --line: #8279ad;
+  --shadow: rgba(30, 15, 80, 0.3);
+  --on-bright: #17122e;
+  --nebula-1: rgba(105, 60, 205, 0.34);
+  --nebula-2: rgba(55, 90, 180, 0.28);
+  --stars: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' fill='%23453a7c'%3E%3Ccircle cx='333' cy='156' r='0.7' opacity='0.77'/%3E%3Ccircle cx='333' cy='156' r='4' opacity='0.12'/%3E%3Ccircle cx='76' cy='550' r='0.5' opacity='0.59'/%3E%3Ccircle cx='61' cy='521' r='0.5' opacity='0.37'/%3E%3Ccircle cx='446' cy='430' r='0.5' opacity='0.51'/%3E%3Ccircle cx='566' cy='436' r='0.5' opacity='0.89'/%3E%3Ccircle cx='128' cy='230' r='1' opacity='0.76'/%3E%3Ccircle cx='65' cy='592' r='0.8' opacity='0.61'/%3E%3Ccircle cx='228' cy='49' r='0.8' opacity='0.91'/%3E%3Ccircle cx='298' cy='431' r='0.5' opacity='0.70'/%3E%3Ccircle cx='586' cy='317' r='0.8' opacity='0.88'/%3E%3Ccircle cx='187' cy='107' r='0.8' opacity='0.72'/%3E%3Ccircle cx='194' cy='383' r='0.5' opacity='0.71'/%3E%3Ccircle cx='66' cy='579' r='0.5' opacity='0.75'/%3E%3Ccircle cx='510' cy='546' r='0.7' opacity='0.86'/%3E%3Ccircle cx='478' cy='466' r='0.6' opacity='0.54'/%3E%3Ccircle cx='186' cy='251' r='0.5' opacity='0.72'/%3E%3Ccircle cx='539' cy='508' r='0.6' opacity='0.82'/%3E%3Ccircle cx='296' cy='76' r='0.5' opacity='0.68'/%3E%3Ccircle cx='170' cy='352' r='0.5' opacity='0.96'/%3E%3Ccircle cx='433' cy='42' r='1' opacity='0.40'/%3E%3Ccircle cx='573' cy='588' r='1.3' opacity='0.92'/%3E%3Ccircle cx='323' cy='350' r='1' opacity='0.58'/%3E%3Ccircle cx='510' cy='595' r='1.3' opacity='0.65'/%3E%3Ccircle cx='97' cy='278' r='0.7' opacity='0.80'/%3E%3Ccircle cx='68' cy='64' r='1' opacity='0.81'/%3E%3Ccircle cx='593' cy='458' r='0.6' opacity='0.82'/%3E%3Ccircle cx='357' cy='25' r='0.7' opacity='0.58'/%3E%3Ccircle cx='121' cy='507' r='0.5' opacity='0.49'/%3E%3Ccircle cx='296' cy='134' r='1' opacity='0.51'/%3E%3Ccircle cx='402' cy='510' r='0.5' opacity='0.46'/%3E%3Ccircle cx='413' cy='564' r='0.6' opacity='0.92'/%3E%3Ccircle cx='442' cy='565' r='0.6' opacity='0.81'/%3E%3Ccircle cx='369' cy='391' r='0.5' opacity='0.45'/%3E%3Ccircle cx='182' cy='156' r='0.5' opacity='0.78'/%3E%3Ccircle cx='14' cy='498' r='1.3' opacity='0.73'/%3E%3Ccircle cx='271' cy='290' r='0.5' opacity='0.44'/%3E%3Ccircle cx='549' cy='380' r='0.8' opacity='0.72'/%3E%3Ccircle cx='130' cy='529' r='0.8' opacity='0.78'/%3E%3Ccircle cx='57' cy='469' r='1.3' opacity='0.86'/%3E%3Ccircle cx='574' cy='403' r='0.7' opacity='0.61'/%3E%3Ccircle cx='108' cy='495' r='1' opacity='0.61'/%3E%3Ccircle cx='197' cy='70' r='0.5' opacity='0.64'/%3E%3Ccircle cx='114' cy='350' r='0.8' opacity='0.38'/%3E%3Ccircle cx='2' cy='582' r='0.5' opacity='0.70'/%3E%3Ccircle cx='374' cy='28' r='0.5' opacity='0.92'/%3E%3Ccircle cx='387' cy='154' r='1' opacity='0.51'/%3E%3Ccircle cx='387' cy='154' r='4' opacity='0.12'/%3E%3Ccircle cx='357' cy='374' r='0.7' opacity='0.43'/%3E%3Ccircle cx='501' cy='479' r='0.7' opacity='0.66'/%3E%3Ccircle cx='89' cy='149' r='0.5' opacity='0.84'/%3E%3Ccircle cx='273' cy='492' r='1.3' opacity='0.80'/%3E%3Ccircle cx='530' cy='25' r='0.5' opacity='0.97'/%3E%3Ccircle cx='542' cy='372' r='0.5' opacity='0.80'/%3E%3Ccircle cx='29' cy='542' r='0.6' opacity='0.99'/%3E%3Ccircle cx='95' cy='269' r='0.8' opacity='0.59'/%3E%3Ccircle cx='173' cy='366' r='1.3' opacity='0.49'/%3E%3Ccircle cx='556' cy='516' r='0.6' opacity='0.76'/%3E%3Ccircle cx='201' cy='247' r='1.3' opacity='0.61'/%3E%3Ccircle cx='234' cy='206' r='0.8' opacity='0.67'/%3E%3Ccircle cx='31' cy='30' r='1.3' opacity='0.53'/%3E%3Ccircle cx='267' cy='200' r='1' opacity='0.74'/%3E%3Ccircle cx='354' cy='459' r='1.3' opacity='0.96'/%3E%3Ccircle cx='359' cy='375' r='0.5' opacity='0.49'/%3E%3Ccircle cx='234' cy='483' r='0.5' opacity='0.57'/%3E%3Ccircle cx='496' cy='3' r='0.7' opacity='0.94'/%3E%3Ccircle cx='354' cy='88' r='1.3' opacity='0.78'/%3E%3Ccircle cx='399' cy='206' r='0.7' opacity='0.93'/%3E%3Ccircle cx='446' cy='342' r='0.5' opacity='0.87'/%3E%3Ccircle cx='407' cy='476' r='0.7' opacity='0.83'/%3E%3Ccircle cx='88' cy='164' r='0.5' opacity='1.00'/%3E%3Ccircle cx='30' cy='156' r='0.8' opacity='0.94'/%3E%3Ccircle cx='151' cy='487' r='1' opacity='0.96'/%3E%3Ccircle cx='161' cy='563' r='0.8' opacity='0.44'/%3E%3Ccircle cx='16' cy='107' r='0.8' opacity='0.84'/%3E%3Ccircle cx='144' cy='446' r='1.3' opacity='0.48'/%3E%3Ccircle cx='218' cy='30' r='0.6' opacity='0.49'/%3E%3Ccircle cx='515' cy='248' r='1.3' opacity='0.73'/%3E%3Ccircle cx='267' cy='559' r='0.7' opacity='0.89'/%3E%3Ccircle cx='64' cy='364' r='0.7' opacity='0.78'/%3E%3Ccircle cx='531' cy='432' r='1.3' opacity='0.95'/%3E%3Ccircle cx='515' cy='135' r='0.8' opacity='0.45'/%3E%3Ccircle cx='524' cy='21' r='1.3' opacity='0.64'/%3E%3Ccircle cx='189' cy='6' r='1.3' opacity='0.87'/%3E%3Ccircle cx='178' cy='146' r='0.7' opacity='0.75'/%3E%3Ccircle cx='125' cy='571' r='0.5' opacity='0.56'/%3E%3Ccircle cx='532' cy='545' r='0.8' opacity='0.66'/%3E%3Ccircle cx='110' cy='575' r='0.5' opacity='0.51'/%3E%3Ccircle cx='285' cy='45' r='1.3' opacity='0.41'/%3E%3Ccircle cx='465' cy='577' r='0.5' opacity='0.84'/%3E%3Ccircle cx='66' cy='455' r='0.6' opacity='0.75'/%3E%3Ccircle cx='519' cy='526' r='0.5' opacity='0.80'/%3E%3Ccircle cx='465' cy='522' r='0.8' opacity='0.87'/%3E%3Ccircle cx='465' cy='522' r='4' opacity='0.12'/%3E%3Ccircle cx='521' cy='255' r='1' opacity='0.69'/%3E%3Ccircle cx='267' cy='574' r='0.5' opacity='0.90'/%3E%3Ccircle cx='142' cy='428' r='0.5' opacity='0.61'/%3E%3Ccircle cx='325' cy='76' r='1' opacity='0.51'/%3E%3Ccircle cx='76' cy='219' r='1' opacity='0.55'/%3E%3Ccircle cx='127' cy='160' r='1' opacity='0.77'/%3E%3Ccircle cx='376' cy='148' r='0.6' opacity='0.92'/%3E%3Ccircle cx='480' cy='226' r='1' opacity='0.97'/%3E%3Ccircle cx='409' cy='500' r='0.5' opacity='0.99'/%3E%3Ccircle cx='231' cy='167' r='1' opacity='0.63'/%3E%3Ccircle cx='529' cy='415' r='0.6' opacity='0.62'/%3E%3Ccircle cx='367' cy='328' r='0.5' opacity='0.82'/%3E%3Ccircle cx='21' cy='348' r='0.8' opacity='0.65'/%3E%3Ccircle cx='20' cy='395' r='0.6' opacity='0.69'/%3E%3Ccircle cx='304' cy='526' r='0.5' opacity='0.42'/%3E%3Ccircle cx='236' cy='109' r='0.5' opacity='0.52'/%3E%3Ccircle cx='42' cy='187' r='0.6' opacity='0.84'/%3E%3Ccircle cx='434' cy='266' r='0.7' opacity='0.45'/%3E%3Ccircle cx='529' cy='586' r='0.7' opacity='0.81'/%3E%3C/svg%3E");
+  --font-heading: "Exo 2", "Varela Round", sans-serif;
+  --font-body: "Exo 2", "Quicksand", sans-serif;
+}
+
+[data-theme="dark"] {
+  --primary: #b99cff;
+  --accent: #cdd3ee;
+  --background: #05040d;
+  --surface: #0a0817;
+  --panel: #120f24;
+  --text: #eceaf7;
+  --text-light: #b8b4d2;
+  --line: #2e2852;
+  --shadow: rgba(0, 0, 0, 0.6);
+  --nebula-1: rgba(115, 60, 220, 0.28);
+  --nebula-2: rgba(40, 90, 180, 0.2);
+  --stars: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' fill='%23ffffff'%3E%3Ccircle cx='93' cy='287' r='0.5' opacity='0.87'/%3E%3Ccircle cx='93' cy='287' r='4' opacity='0.12'/%3E%3Ccircle cx='189' cy='437' r='0.5' opacity='0.52'/%3E%3Ccircle cx='19' cy='92' r='1.3' opacity='0.52'/%3E%3Ccircle cx='229' cy='70' r='0.6' opacity='0.91'/%3E%3Ccircle cx='466' cy='13' r='0.6' opacity='1.00'/%3E%3Ccircle cx='429' cy='276' r='0.8' opacity='0.43'/%3E%3Ccircle cx='541' cy='246' r='0.5' opacity='0.98'/%3E%3Ccircle cx='270' cy='53' r='0.5' opacity='0.48'/%3E%3Ccircle cx='321' cy='314' r='0.8' opacity='0.84'/%3E%3Ccircle cx='298' cy='458' r='0.8' opacity='0.79'/%3E%3Ccircle cx='279' cy='357' r='1.3' opacity='0.36'/%3E%3Ccircle cx='258' cy='39' r='0.5' opacity='0.36'/%3E%3Ccircle cx='519' cy='566' r='0.5' opacity='0.68'/%3E%3Ccircle cx='253' cy='459' r='0.5' opacity='0.78'/%3E%3Ccircle cx='444' cy='508' r='0.8' opacity='0.89'/%3E%3Ccircle cx='404' cy='520' r='0.6' opacity='0.80'/%3E%3Ccircle cx='237' cy='352' r='0.5' opacity='0.89'/%3E%3Ccircle cx='145' cy='416' r='0.6' opacity='0.99'/%3E%3Ccircle cx='134' cy='16' r='0.5' opacity='0.76'/%3E%3Ccircle cx='263' cy='443' r='0.5' opacity='0.39'/%3E%3Ccircle cx='392' cy='520' r='1' opacity='0.98'/%3E%3Ccircle cx='250' cy='302' r='0.5' opacity='0.65'/%3E%3Ccircle cx='163' cy='277' r='0.7' opacity='0.35'/%3E%3Ccircle cx='374' cy='338' r='0.8' opacity='0.56'/%3E%3Ccircle cx='37' cy='318' r='0.5' opacity='0.58'/%3E%3Ccircle cx='3' cy='345' r='0.7' opacity='0.40'/%3E%3Ccircle cx='287' cy='516' r='1' opacity='0.48'/%3E%3Ccircle cx='518' cy='7' r='0.5' opacity='0.52'/%3E%3Ccircle cx='93' cy='149' r='0.7' opacity='0.73'/%3E%3Ccircle cx='405' cy='25' r='0.6' opacity='0.55'/%3E%3Ccircle cx='240' cy='88' r='0.8' opacity='0.97'/%3E%3Ccircle cx='160' cy='400' r='1.3' opacity='0.56'/%3E%3Ccircle cx='508' cy='155' r='0.6' opacity='0.82'/%3E%3Ccircle cx='150' cy='46' r='1.3' opacity='0.89'/%3E%3Ccircle cx='527' cy='441' r='1' opacity='0.81'/%3E%3Ccircle cx='519' cy='144' r='0.8' opacity='0.84'/%3E%3Ccircle cx='584' cy='18' r='1.3' opacity='0.80'/%3E%3Ccircle cx='237' cy='89' r='0.5' opacity='0.38'/%3E%3Ccircle cx='371' cy='109' r='0.7' opacity='0.89'/%3E%3Ccircle cx='573' cy='53' r='1' opacity='0.36'/%3E%3Ccircle cx='546' cy='252' r='0.7' opacity='0.52'/%3E%3Ccircle cx='469' cy='73' r='1' opacity='0.96'/%3E%3Ccircle cx='550' cy='96' r='1' opacity='0.69'/%3E%3Ccircle cx='487' cy='260' r='1.3' opacity='0.40'/%3E%3Ccircle cx='273' cy='242' r='1' opacity='0.84'/%3E%3Ccircle cx='238' cy='473' r='0.7' opacity='0.90'/%3E%3Ccircle cx='238' cy='473' r='4' opacity='0.12'/%3E%3Ccircle cx='80' cy='492' r='1' opacity='0.54'/%3E%3Ccircle cx='49' cy='205' r='0.5' opacity='0.74'/%3E%3Ccircle cx='341' cy='262' r='1' opacity='0.83'/%3E%3Ccircle cx='313' cy='583' r='0.5' opacity='0.36'/%3E%3Ccircle cx='64' cy='499' r='0.6' opacity='0.98'/%3E%3Ccircle cx='103' cy='224' r='1' opacity='0.67'/%3E%3Ccircle cx='530' cy='294' r='0.7' opacity='0.65'/%3E%3Ccircle cx='123' cy='564' r='0.5' opacity='0.55'/%3E%3Ccircle cx='89' cy='486' r='0.5' opacity='0.54'/%3E%3Ccircle cx='80' cy='520' r='0.7' opacity='1.00'/%3E%3Ccircle cx='398' cy='216' r='0.5' opacity='0.40'/%3E%3Ccircle cx='94' cy='147' r='1' opacity='0.69'/%3E%3Ccircle cx='370' cy='137' r='0.8' opacity='0.88'/%3E%3Ccircle cx='522' cy='288' r='0.5' opacity='0.81'/%3E%3Ccircle cx='238' cy='511' r='0.7' opacity='0.61'/%3E%3Ccircle cx='164' cy='5' r='0.7' opacity='0.79'/%3E%3Ccircle cx='417' cy='311' r='1' opacity='0.44'/%3E%3Ccircle cx='354' cy='387' r='0.6' opacity='0.43'/%3E%3Ccircle cx='341' cy='3' r='0.6' opacity='0.84'/%3E%3Ccircle cx='409' cy='124' r='0.5' opacity='0.81'/%3E%3Ccircle cx='298' cy='261' r='0.6' opacity='0.39'/%3E%3Ccircle cx='401' cy='80' r='0.6' opacity='0.95'/%3E%3Ccircle cx='283' cy='51' r='0.6' opacity='0.42'/%3E%3Ccircle cx='294' cy='154' r='0.5' opacity='0.98'/%3E%3Ccircle cx='448' cy='525' r='0.6' opacity='0.47'/%3E%3Ccircle cx='384' cy='440' r='0.5' opacity='0.88'/%3E%3Ccircle cx='411' cy='569' r='0.8' opacity='0.48'/%3E%3Ccircle cx='84' cy='52' r='1' opacity='0.62'/%3E%3Ccircle cx='143' cy='295' r='0.7' opacity='0.38'/%3E%3Ccircle cx='565' cy='132' r='0.5' opacity='0.66'/%3E%3Ccircle cx='353' cy='290' r='0.6' opacity='0.52'/%3E%3Ccircle cx='268' cy='417' r='1' opacity='0.51'/%3E%3Ccircle cx='496' cy='572' r='1' opacity='0.61'/%3E%3Ccircle cx='173' cy='167' r='0.5' opacity='0.49'/%3E%3Ccircle cx='511' cy='565' r='0.5' opacity='0.64'/%3E%3Ccircle cx='342' cy='462' r='0.7' opacity='0.44'/%3E%3Ccircle cx='199' cy='251' r='0.5' opacity='0.46'/%3E%3Ccircle cx='571' cy='95' r='0.6' opacity='0.51'/%3E%3Ccircle cx='266' cy='585' r='0.5' opacity='0.93'/%3E%3Ccircle cx='424' cy='394' r='0.7' opacity='0.83'/%3E%3Ccircle cx='217' cy='387' r='0.6' opacity='0.57'/%3E%3Ccircle cx='65' cy='512' r='0.6' opacity='0.72'/%3E%3Ccircle cx='370' cy='130' r='1' opacity='0.68'/%3E%3Ccircle cx='223' cy='96' r='0.6' opacity='0.93'/%3E%3Ccircle cx='395' cy='411' r='1' opacity='0.64'/%3E%3Ccircle cx='395' cy='411' r='4' opacity='0.12'/%3E%3Ccircle cx='321' cy='24' r='0.5' opacity='0.37'/%3E%3Ccircle cx='486' cy='503' r='0.5' opacity='0.40'/%3E%3Ccircle cx='542' cy='481' r='0.7' opacity='0.51'/%3E%3Ccircle cx='113' cy='231' r='0.5' opacity='0.45'/%3E%3Ccircle cx='113' cy='470' r='0.5' opacity='0.71'/%3E%3Ccircle cx='42' cy='3' r='1.3' opacity='0.43'/%3E%3Ccircle cx='585' cy='40' r='1' opacity='0.81'/%3E%3Ccircle cx='133' cy='259' r='0.8' opacity='0.76'/%3E%3Ccircle cx='116' cy='103' r='0.5' opacity='0.55'/%3E%3Ccircle cx='598' cy='198' r='0.7' opacity='0.52'/%3E%3Ccircle cx='3' cy='12' r='0.8' opacity='0.55'/%3E%3Ccircle cx='473' cy='287' r='0.6' opacity='0.77'/%3E%3Ccircle cx='250' cy='488' r='0.8' opacity='0.50'/%3E%3Ccircle cx='254' cy='31' r='0.7' opacity='0.81'/%3E%3Ccircle cx='316' cy='58' r='0.5' opacity='0.48'/%3E%3Ccircle cx='432' cy='85' r='0.6' opacity='0.50'/%3E%3Ccircle cx='436' cy='381' r='0.5' opacity='0.67'/%3E%3Ccircle cx='348' cy='432' r='0.6' opacity='0.79'/%3E%3Ccircle cx='204' cy='8' r='1.3' opacity='0.54'/%3E%3Ccircle cx='518' cy='71' r='0.5' opacity='0.67'/%3E%3Ccircle cx='207' cy='321' r='1.3' opacity='0.88'/%3E%3Ccircle cx='238' cy='478' r='0.5' opacity='0.52'/%3E%3Ccircle cx='304' cy='113' r='0.8' opacity='0.67'/%3E%3Ccircle cx='193' cy='230' r='0.7' opacity='0.62'/%3E%3Ccircle cx='59' cy='151' r='0.7' opacity='0.39'/%3E%3Ccircle cx='26' cy='147' r='0.7' opacity='0.38'/%3E%3Ccircle cx='63' cy='190' r='0.7' opacity='0.64'/%3E%3Ccircle cx='323' cy='117' r='0.5' opacity='0.96'/%3E%3Ccircle cx='339' cy='197' r='0.5' opacity='0.77'/%3E%3Ccircle cx='539' cy='480' r='0.5' opacity='0.55'/%3E%3Ccircle cx='389' cy='384' r='0.6' opacity='0.64'/%3E%3Ccircle cx='113' cy='4' r='0.5' opacity='0.53'/%3E%3Ccircle cx='361' cy='432' r='0.5' opacity='0.71'/%3E%3Ccircle cx='214' cy='391' r='0.6' opacity='0.85'/%3E%3Ccircle cx='318' cy='444' r='0.5' opacity='0.38'/%3E%3Ccircle cx='486' cy='202' r='0.6' opacity='0.70'/%3E%3Ccircle cx='459' cy='199' r='0.6' opacity='0.59'/%3E%3Ccircle cx='487' cy='33' r='1' opacity='0.62'/%3E%3Ccircle cx='416' cy='43' r='0.7' opacity='0.37'/%3E%3Ccircle cx='66' cy='65' r='0.6' opacity='0.48'/%3E%3Ccircle cx='66' cy='349' r='0.6' opacity='0.53'/%3E%3Ccircle cx='46' cy='270' r='1' opacity='0.82'/%3E%3Ccircle cx='326' cy='284' r='0.6' opacity='0.35'/%3E%3Ccircle cx='68' cy='26' r='1.3' opacity='0.50'/%3E%3Ccircle cx='488' cy='478' r='1.3' opacity='0.60'/%3E%3Ccircle cx='488' cy='478' r='4' opacity='0.12'/%3E%3Ccircle cx='259' cy='442' r='1.3' opacity='0.67'/%3E%3Ccircle cx='510' cy='189' r='0.5' opacity='0.87'/%3E%3Ccircle cx='312' cy='156' r='0.8' opacity='0.50'/%3E%3Ccircle cx='329' cy='473' r='0.6' opacity='0.86'/%3E%3Ccircle cx='82' cy='526' r='0.5' opacity='0.60'/%3E%3Ccircle cx='165' cy='255' r='0.7' opacity='0.39'/%3E%3Ccircle cx='36' cy='495' r='0.8' opacity='0.70'/%3E%3Ccircle cx='166' cy='438' r='0.5' opacity='0.99'/%3E%3Ccircle cx='273' cy='88' r='0.5' opacity='0.41'/%3E%3Ccircle cx='512' cy='459' r='0.5' opacity='0.50'/%3E%3Ccircle cx='428' cy='473' r='0.8' opacity='0.93'/%3E%3Ccircle cx='242' cy='553' r='1.3' opacity='0.85'/%3E%3Ccircle cx='126' cy='302' r='0.6' opacity='0.53'/%3E%3Ccircle cx='276' cy='383' r='0.6' opacity='0.83'/%3E%3Ccircle cx='205' cy='451' r='0.5' opacity='0.47'/%3E%3Ccircle cx='243' cy='159' r='0.6' opacity='0.92'/%3E%3Ccircle cx='594' cy='194' r='0.6' opacity='0.39'/%3E%3Ccircle cx='259' cy='253' r='0.8' opacity='0.69'/%3E%3Ccircle cx='104' cy='477' r='0.5' opacity='0.42'/%3E%3Ccircle cx='488' cy='238' r='1.3' opacity='0.64'/%3E%3Ccircle cx='384' cy='43' r='0.6' opacity='0.50'/%3E%3Ccircle cx='53' cy='196' r='0.8' opacity='0.98'/%3E%3Ccircle cx='200' cy='78' r='0.6' opacity='0.68'/%3E%3Ccircle cx='184' cy='461' r='0.8' opacity='0.52'/%3E%3Ccircle cx='8' cy='110' r='1' opacity='0.74'/%3E%3Ccircle cx='360' cy='224' r='0.5' opacity='0.59'/%3E%3Ccircle cx='146' cy='47' r='0.5' opacity='1.00'/%3E%3Ccircle cx='41' cy='210' r='1.3' opacity='0.36'/%3E%3Ccircle cx='337' cy='420' r='1' opacity='0.59'/%3E%3Ccircle cx='321' cy='81' r='0.5' opacity='0.37'/%3E%3Ccircle cx='509' cy='563' r='0.7' opacity='0.39'/%3E%3Ccircle cx='105' cy='406' r='1' opacity='0.71'/%3E%3Ccircle cx='548' cy='95' r='1' opacity='0.46'/%3E%3Ccircle cx='279' cy='421' r='0.6' opacity='0.78'/%3E%3C/svg%3E");
+}
+
+/* ==========================================================
+      2. Общие стили и типографика
+      ========================================================== */
+
+body {
+  background-color: var(--background);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--bright);
+  color: var(--on-bright);
+}
+
+h2 {
+  color: var(--primary);
+  font-size: clamp(1.8rem, 4.5vw, 2.9rem);
+  text-transform: uppercase;
+  text-shadow: 0 10px 28px var(--shadow);
+  margin-bottom: 1rem;
+}
+
+[data-theme="light"] h2 {
+  text-shadow: 3px 3px 0 #c9b6ff;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+h2,
+[data-theme="light"] h2 {
+  text-shadow: none;
+  letter-spacing: 0.08em;
+}
+
+[data-theme="dark"] h2 {
+  text-shadow: 0 0 22px rgba(150, 110, 255, 0.55);
+}
+
+/* ==========================================================
+      3. Шапка: логотип и переключатель темы
+      ========================================================== */
+
+.logo {
+  height: 38px;
+  width: min(230px, 62vw);
+  object-fit: contain;
+}
+
+img.logo {
+  content: url("../img/logo-light.svg");
+}
+
+[data-theme="dark"] img.logo {
+  content: url("../img/logo-dark.svg");
+}
+
+.theme-toggle:hover {
+  background: var(--bright);
+  color: var(--on-bright);
+}
+
+.theme-toggle:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+[data-theme="dark"] .light-icon,
+[data-theme="light"] .dark-icon {
+  display: none;
+}
+
+header {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--line);
+  border-bottom-width: 1px;
+}
+
+.theme-toggle {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  font-size: 1.2rem;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 28px var(--shadow);
+  cursor: pointer;
+  border-radius: 50%;
+  border-width: 1px;
+}
+
+/* ==========================================================
+      4. Hero-баннер
+      ========================================================== */
+
+.hero {
+  min-height: 80vh;
+}
+
+.hero-banner {
+  height: 80vh;
+  min-height: 460px;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero .container,
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: clamp(1.5rem, 6vw, 3.5rem);
+  text-transform: uppercase;
+  text-shadow: 5px 5px 0 #0b0720;
+}
+
+.hero,
+.hero-banner {
+  position: relative;
+  background: url("../img/hero.png") no-repeat center center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  border-bottom: 1px solid #7c63c9;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.hero::before,
+.hero-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' fill='%23ffffff'%3E%3Ccircle cx='429' cy='54' r='0.6' opacity='0.83'/%3E%3Ccircle cx='429' cy='54' r='4' opacity='0.12'/%3E%3Ccircle cx='367' cy='426' r='0.7' opacity='0.36'/%3E%3Ccircle cx='374' cy='203' r='0.7' opacity='0.82'/%3E%3Ccircle cx='210' cy='8' r='0.7' opacity='0.94'/%3E%3Ccircle cx='435' cy='118' r='1.3' opacity='0.41'/%3E%3Ccircle cx='593' cy='375' r='0.7' opacity='0.85'/%3E%3Ccircle cx='135' cy='17' r='0.5' opacity='0.71'/%3E%3Ccircle cx='408' cy='93' r='0.8' opacity='0.75'/%3E%3Ccircle cx='381' cy='518' r='0.5' opacity='0.44'/%3E%3Ccircle cx='292' cy='167' r='0.8' opacity='0.46'/%3E%3Ccircle cx='70' cy='113' r='0.7' opacity='0.67'/%3E%3Ccircle cx='204' cy='310' r='0.5' opacity='0.89'/%3E%3Ccircle cx='46' cy='496' r='0.6' opacity='0.38'/%3E%3Ccircle cx='399' cy='90' r='1' opacity='0.75'/%3E%3Ccircle cx='166' cy='229' r='0.8' opacity='0.61'/%3E%3Ccircle cx='202' cy='486' r='0.5' opacity='0.72'/%3E%3Ccircle cx='44' cy='411' r='0.8' opacity='0.45'/%3E%3Ccircle cx='369' cy='128' r='0.5' opacity='0.51'/%3E%3Ccircle cx='199' cy='44' r='0.8' opacity='0.90'/%3E%3Ccircle cx='41' cy='333' r='0.5' opacity='0.60'/%3E%3Ccircle cx='468' cy='565' r='1.3' opacity='0.76'/%3E%3Ccircle cx='315' cy='432' r='0.6' opacity='0.73'/%3E%3Ccircle cx='437' cy='400' r='1' opacity='0.59'/%3E%3Ccircle cx='517' cy='450' r='0.5' opacity='0.37'/%3E%3Ccircle cx='503' cy='478' r='0.5' opacity='0.64'/%3E%3Ccircle cx='471' cy='185' r='1.3' opacity='0.66'/%3E%3Ccircle cx='111' cy='70' r='0.5' opacity='0.58'/%3E%3Ccircle cx='376' cy='95' r='1.3' opacity='0.64'/%3E%3Ccircle cx='524' cy='43' r='0.5' opacity='0.76'/%3E%3Ccircle cx='86' cy='323' r='1.3' opacity='0.82'/%3E%3Ccircle cx='83' cy='57' r='1.3' opacity='0.68'/%3E%3Ccircle cx='388' cy='141' r='0.5' opacity='0.91'/%3E%3Ccircle cx='114' cy='200' r='0.5' opacity='0.99'/%3E%3Ccircle cx='505' cy='296' r='1.3' opacity='0.95'/%3E%3Ccircle cx='171' cy='228' r='0.5' opacity='0.89'/%3E%3Ccircle cx='260' cy='164' r='0.6' opacity='0.93'/%3E%3Ccircle cx='283' cy='469' r='0.5' opacity='0.52'/%3E%3Ccircle cx='493' cy='215' r='0.8' opacity='0.52'/%3E%3Ccircle cx='520' cy='245' r='0.6' opacity='0.59'/%3E%3Ccircle cx='205' cy='188' r='0.7' opacity='0.45'/%3E%3Ccircle cx='286' cy='337' r='0.7' opacity='0.46'/%3E%3Ccircle cx='272' cy='119' r='1.3' opacity='0.69'/%3E%3Ccircle cx='370' cy='465' r='0.8' opacity='0.69'/%3E%3Ccircle cx='109' cy='260' r='0.8' opacity='0.76'/%3E%3Ccircle cx='405' cy='382' r='0.6' opacity='0.59'/%3E%3Ccircle cx='379' cy='593' r='0.5' opacity='0.58'/%3E%3Ccircle cx='379' cy='593' r='4' opacity='0.12'/%3E%3Ccircle cx='85' cy='454' r='0.5' opacity='0.46'/%3E%3Ccircle cx='51' cy='305' r='1.3' opacity='0.69'/%3E%3Ccircle cx='319' cy='322' r='1' opacity='0.35'/%3E%3Ccircle cx='36' cy='228' r='0.5' opacity='0.54'/%3E%3Ccircle cx='444' cy='429' r='0.8' opacity='0.59'/%3E%3Ccircle cx='50' cy='137' r='0.7' opacity='0.50'/%3E%3Ccircle cx='48' cy='24' r='0.5' opacity='0.35'/%3E%3Ccircle cx='365' cy='313' r='0.5' opacity='0.69'/%3E%3Ccircle cx='548' cy='231' r='0.7' opacity='0.73'/%3E%3Ccircle cx='138' cy='211' r='0.6' opacity='0.76'/%3E%3Ccircle cx='488' cy='164' r='0.5' opacity='0.36'/%3E%3Ccircle cx='251' cy='154' r='0.7' opacity='0.41'/%3E%3Ccircle cx='150' cy='278' r='0.7' opacity='0.88'/%3E%3Ccircle cx='13' cy='59' r='1' opacity='0.88'/%3E%3Ccircle cx='360' cy='594' r='0.7' opacity='0.74'/%3E%3Ccircle cx='532' cy='506' r='0.5' opacity='0.46'/%3E%3Ccircle cx='2' cy='47' r='0.5' opacity='0.70'/%3E%3Ccircle cx='417' cy='192' r='0.5' opacity='0.45'/%3E%3Ccircle cx='109' cy='14' r='0.8' opacity='0.71'/%3E%3Ccircle cx='203' cy='147' r='0.7' opacity='0.48'/%3E%3Ccircle cx='521' cy='427' r='1.3' opacity='0.75'/%3E%3Ccircle cx='522' cy='318' r='0.5' opacity='0.55'/%3E%3Ccircle cx='51' cy='491' r='1' opacity='0.70'/%3E%3Ccircle cx='386' cy='449' r='1' opacity='0.94'/%3E%3Ccircle cx='84' cy='465' r='0.5' opacity='0.50'/%3E%3Ccircle cx='109' cy='269' r='0.5' opacity='0.77'/%3E%3Ccircle cx='128' cy='345' r='1' opacity='0.95'/%3E%3Ccircle cx='271' cy='55' r='0.6' opacity='0.76'/%3E%3Ccircle cx='448' cy='537' r='0.6' opacity='0.54'/%3E%3Ccircle cx='224' cy='89' r='0.8' opacity='0.36'/%3E%3Ccircle cx='268' cy='243' r='1.3' opacity='0.83'/%3E%3Ccircle cx='165' cy='336' r='0.5' opacity='0.92'/%3E%3Ccircle cx='338' cy='246' r='0.7' opacity='0.94'/%3E%3Ccircle cx='551' cy='482' r='0.7' opacity='0.90'/%3E%3Ccircle cx='8' cy='29' r='0.7' opacity='0.97'/%3E%3Ccircle cx='241' cy='586' r='0.6' opacity='0.86'/%3E%3Ccircle cx='402' cy='81' r='0.8' opacity='0.94'/%3E%3Ccircle cx='150' cy='35' r='0.5' opacity='0.42'/%3E%3Ccircle cx='167' cy='355' r='0.5' opacity='0.81'/%3E%3Ccircle cx='33' cy='44' r='0.5' opacity='0.80'/%3E%3Ccircle cx='45' cy='71' r='1' opacity='0.38'/%3E%3Ccircle cx='374' cy='206' r='1.3' opacity='0.97'/%3E%3Ccircle cx='548' cy='69' r='1.3' opacity='0.84'/%3E%3Ccircle cx='395' cy='111' r='0.5' opacity='0.48'/%3E%3Ccircle cx='116' cy='36' r='0.5' opacity='0.97'/%3E%3Ccircle cx='116' cy='36' r='4' opacity='0.12'/%3E%3Ccircle cx='91' cy='296' r='0.7' opacity='0.41'/%3E%3Ccircle cx='102' cy='211' r='0.6' opacity='0.56'/%3E%3Ccircle cx='435' cy='269' r='0.5' opacity='0.58'/%3E%3Ccircle cx='291' cy='51' r='1' opacity='0.84'/%3E%3Ccircle cx='330' cy='517' r='0.7' opacity='0.90'/%3E%3Ccircle cx='33' cy='424' r='0.5' opacity='0.63'/%3E%3Ccircle cx='102' cy='357' r='0.7' opacity='0.81'/%3E%3Ccircle cx='552' cy='581' r='0.5' opacity='0.81'/%3E%3Ccircle cx='95' cy='590' r='1.3' opacity='0.54'/%3E%3Ccircle cx='448' cy='3' r='0.8' opacity='0.48'/%3E%3Ccircle cx='57' cy='6' r='0.6' opacity='0.67'/%3E%3Ccircle cx='505' cy='190' r='0.7' opacity='0.74'/%3E%3Ccircle cx='529' cy='268' r='0.8' opacity='0.96'/%3E%3Ccircle cx='292' cy='221' r='1' opacity='0.50'/%3E%3Ccircle cx='171' cy='114' r='1' opacity='0.85'/%3E%3Ccircle cx='504' cy='576' r='1.3' opacity='0.42'/%3E%3Ccircle cx='336' cy='366' r='0.5' opacity='0.61'/%3E%3Ccircle cx='406' cy='90' r='0.7' opacity='0.93'/%3E%3Ccircle cx='27' cy='382' r='0.5' opacity='0.55'/%3E%3Ccircle cx='440' cy='560' r='0.8' opacity='0.46'/%3E%3Ccircle cx='241' cy='473' r='0.5' opacity='0.70'/%3E%3Ccircle cx='36' cy='358' r='0.8' opacity='0.56'/%3E%3Ccircle cx='161' cy='463' r='1' opacity='0.71'/%3E%3Ccircle cx='333' cy='175' r='0.7' opacity='0.64'/%3E%3Ccircle cx='265' cy='595' r='0.5' opacity='0.43'/%3E%3Ccircle cx='475' cy='245' r='0.8' opacity='0.47'/%3E%3Ccircle cx='310' cy='160' r='1' opacity='0.45'/%3E%3Ccircle cx='255' cy='336' r='0.8' opacity='0.69'/%3E%3Ccircle cx='166' cy='243' r='0.6' opacity='0.97'/%3E%3Ccircle cx='266' cy='106' r='0.5' opacity='0.98'/%3E%3Ccircle cx='106' cy='202' r='0.7' opacity='0.45'/%3E%3Ccircle cx='153' cy='311' r='1' opacity='0.54'/%3E%3Ccircle cx='282' cy='202' r='0.5' opacity='0.76'/%3E%3Ccircle cx='111' cy='289' r='0.5' opacity='0.93'/%3E%3Ccircle cx='477' cy='36' r='0.5' opacity='0.61'/%3E%3Ccircle cx='449' cy='229' r='0.8' opacity='0.99'/%3E%3Ccircle cx='305' cy='476' r='0.5' opacity='0.44'/%3E%3Ccircle cx='416' cy='7' r='1' opacity='0.51'/%3E%3Ccircle cx='442' cy='589' r='0.8' opacity='0.84'/%3E%3Ccircle cx='433' cy='236' r='1' opacity='0.82'/%3E%3Ccircle cx='236' cy='187' r='1' opacity='0.43'/%3E%3Ccircle cx='444' cy='322' r='0.6' opacity='0.76'/%3E%3Ccircle cx='102' cy='431' r='0.5' opacity='0.86'/%3E%3Ccircle cx='162' cy='258' r='1.3' opacity='0.63'/%3E%3Ccircle cx='468' cy='22' r='0.8' opacity='0.91'/%3E%3Ccircle cx='468' cy='22' r='4' opacity='0.12'/%3E%3Ccircle cx='532' cy='189' r='1' opacity='0.56'/%3E%3Ccircle cx='12' cy='400' r='1.3' opacity='0.67'/%3E%3Ccircle cx='110' cy='41' r='0.6' opacity='0.70'/%3E%3Ccircle cx='166' cy='206' r='0.8' opacity='0.58'/%3E%3Ccircle cx='590' cy='469' r='0.8' opacity='0.48'/%3E%3Ccircle cx='489' cy='526' r='0.5' opacity='0.77'/%3E%3Ccircle cx='380' cy='536' r='0.6' opacity='0.62'/%3E%3Ccircle cx='469' cy='217' r='1' opacity='0.47'/%3E%3Ccircle cx='528' cy='127' r='1' opacity='0.99'/%3E%3Ccircle cx='366' cy='59' r='0.6' opacity='0.53'/%3E%3Ccircle cx='411' cy='64' r='0.5' opacity='0.40'/%3E%3Ccircle cx='432' cy='362' r='0.8' opacity='0.52'/%3E%3Ccircle cx='231' cy='312' r='1' opacity='0.61'/%3E%3Ccircle cx='541' cy='226' r='1.3' opacity='0.97'/%3E%3C/svg%3E"),
+    radial-gradient(
+      ellipse 55% 45% at 22% 30%,
+      rgba(140, 70, 230, 0.45),
+      transparent
+    ),
+    radial-gradient(
+      ellipse 45% 40% at 70% 18%,
+      rgba(50, 110, 210, 0.35),
+      transparent
+    ),
+    linear-gradient(rgba(6, 4, 18, 0.72), rgba(14, 8, 36, 0.78));
+}
+
+/* планета с освещённым краем и атмосферой */
+.hero::after,
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 82%;
+  width: 220vw;
+  height: 220vw;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 0%,
+    #4a3590 0%,
+    #1d1448 7%,
+    #08051a 18%
+  );
+  box-shadow: inset 0 3px 10px rgba(225, 215, 255, 0.95),
+    0 -2px 14px rgba(190, 165, 255, 0.9), 0 -14px 60px rgba(130, 90, 240, 0.65);
+}
+
+.hero-content {
+  margin: 0 1rem;
+  padding: 2.5rem clamp(0.75rem, 4vw, 3.5rem);
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.hero-content h2 {
+  margin-bottom: 1.75rem;
+  font-size: clamp(2.2rem, 8vw, 5.5rem);
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #fff;
+  text-shadow: 0 0 30px rgba(170, 135, 255, 0.85), 0 4px 14px rgba(0, 0, 0, 0.6);
+}
+
+.hero-content p {
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  color: #e4e1f5;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-shadow: 0 2px 10px #000;
+}
+
+.hero-banner .hero-content {
+  max-width: 960px;
+}
+
+.hero-banner .hero-content h2 {
+  font-size: clamp(1.6rem, 4.8vw, 3.8rem);
+  line-height: 1.3;
+  letter-spacing: 0.06em;
+  margin: 0;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.hero-content h2 span {
+  color: #c3a8ff;
+}
+
+.hero-content h2 small {
+  display: block;
+  margin-top: 1rem;
+  font-size: max(0.45em, 1rem);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: #e4e1f5;
+}
+
+/* ==========================================================
+      5. Общее для секций
+      ========================================================== */
+
+.section-heading {
+  margin-bottom: 4rem;
+}
+
+/* звёздное небо и туманности */
+.countries,
+.contact {
+  background-color: var(--background);
+  background-image: linear-gradient(var(--grid) 2px, transparent 2px),
+    linear-gradient(90deg, var(--grid) 2px, transparent 2px);
+  background-size: 32px 32px;
+  background: var(--stars),
+    radial-gradient(ellipse 60% 50% at 10% 20%, var(--nebula-1), transparent),
+    radial-gradient(ellipse 55% 55% at 92% 85%, var(--nebula-2), transparent),
+    var(--background);
+}
+
+/* ==========================================================
+      6. Блок "Any Device": карточки Terms / Privacy
+      ========================================================== */
+
+.device-section h4 {
+  color: var(--text-light);
+  font-family: var(--font-body);
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  margin-top: 1.5rem;
+}
+
+/* подзаголовок над карточками */
+.device-section .section-heading + .section-heading h4 {
+  font-family: var(--font-heading);
+  font-size: clamp(0.85rem, 2vw, 1.15rem);
+  text-transform: uppercase;
+}
+
+.countries h2 {
+  margin-bottom: 3rem;
+}
+
+.countries img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.countries .col-6 {
+  cursor: pointer;
+}
+
+/* карточки-модули с тонкой подсветкой сверху */
+.country-link {
+  display: block;
+  height: 100%;
+  padding: 1.5rem 0.5rem 1rem;
+  color: inherit;
+  text-decoration: none;
+  background: linear-gradient(90deg, transparent, #9c7dff, transparent) top /
+      80% 1px no-repeat,
+    var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 10px 28px var(--shadow);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.countries h5 {
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.8;
+  text-transform: uppercase;
+  margin-bottom: 0;
+}
+
+.country-link:hover,
+.country-link:focus-visible {
+  transform: translateY(-6px);
+  border-color: #9c7dff;
+  box-shadow: 0 16px 36px var(--shadow), 0 0 26px rgba(140, 100, 255, 0.45);
+  background: var(--bright);
+  outline: none;
+  background-color: var(--surface);
+}
+
+.country-link:active {
+  transform: translateY(1px);
+}
+
+.country-link:hover h5,
+.country-link:focus-visible h5 {
+  color: var(--primary);
+}
+
+.flag-icon {
+  display: inline-block;
+  font-size: 4rem;
+  margin-bottom: 1.25rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.policy-icon {
+  display: inline-block;
+  font-size: 3.5rem;
+  line-height: 1;
+  margin-bottom: 1.25rem;
+  color: var(--primary);
+}
+
+[data-theme="dark"] .policy-icon {
+  text-shadow: 0 0 22px rgba(150, 110, 255, 0.7);
+}
+
+/* ==========================================================
+      7. Блок преимуществ
+      ========================================================== */
+
+.device-section,
+.countries,
+.advantages,
+.contact {
+  padding: 120px 0;
+}
+
+.advantages h2 {
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.advantages h5 {
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  line-height: 1.3;
+  color: var(--text-light);
+  margin-bottom: 4rem;
+}
+
+.advantage-item:hover {
+  transform: translateY(-6px);
+  border-color: #9c7dff;
+  box-shadow: 0 16px 36px var(--shadow), 0 0 26px rgba(140, 100, 255, 0.45);
+}
+
+.advantage-item p {
+  color: var(--text-light);
+  font-size: 1.05rem;
+  line-height: 1.35;
+  margin-bottom: 0;
+}
+
+.advantages i {
+  color: var(--accent);
+}
+
+.advantages {
+  background-color: var(--surface);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--stars) 220px 140px,
+    radial-gradient(ellipse 50% 60% at 85% 15%, var(--nebula-1), transparent),
+    radial-gradient(ellipse 60% 50% at 5% 90%, var(--nebula-2), transparent),
+    var(--surface);
+  border-width: 1px 0;
+}
+
+.advantage-item {
+  height: 100%;
+  background: linear-gradient(90deg, transparent, #9c7dff, transparent) top /
+      80% 1px no-repeat,
+    var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 10px 28px var(--shadow);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  padding: 2rem 1.75rem;
+}
+
+.advantage-item h4 {
+  color: var(--primary);
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line);
+  border-bottom-width: 1px;
+  letter-spacing: 0.08em;
+}
+
+.advantages .section-heading h4 {
+  color: var(--primary);
+  font-size: clamp(1.15rem, 2.6vw, 1.6rem);
+  letter-spacing: 0.08em;
+  margin: 1.5rem 0 0.75rem;
+}
+
+/* ==========================================================
+      8. Контакты
+      ========================================================== */
+
+.contact {
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-content h5 {
+  color: #17122e;
+  font-size: clamp(0.85rem, 2.4vw, 1.15rem);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.contact-content a {
+  display: inline-block;
+  color: #17122e;
+  font-family: var(--font-heading);
+  font-size: clamp(0.8rem, 2.2vw, 1.05rem);
+  line-height: 1.8;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-content a:hover {
+  text-decoration: underline;
+}
+
+.contact-content .contact-icon {
+  font-size: 3rem;
+  color: #17122e;
+  margin-bottom: 1rem;
+}
+
+/* блок контактов с орбитами */
+.contact-content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid #8f78d8;
+  border-radius: 28px;
+  background: linear-gradient(150deg, #2a1a66, #120b30 60%, #1c2b5c);
+  color: #fff;
+  box-shadow: 0 20px 50px var(--shadow), 0 0 40px rgba(130, 90, 240, 0.35);
+}
+
+.contact-content::before,
+.contact-content::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 50%;
+  width: 130%;
+  height: 55%;
+  border: 1px solid rgba(205, 211, 238, 0.28);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotate(-12deg);
+}
+
+.contact-content::after {
+  width: 90%;
+  height: 34%;
+}
+
+.contact-content h5,
+.contact-content a,
+.contact-content .contact-icon {
+  color: #fff;
+}
+
+/* ==========================================================
+      9. Футер
+      ========================================================== */
+
+footer .container > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+@media (min-width: 576px) {
+  footer .container > div {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0;
+  }
+}
+
+footer {
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  padding: 40px 0;
+  border-top-width: 1px;
+}
+
+/* ==========================================================
+      10. Кнопки и signup (другие страницы)
+      ========================================================== */
+
+.btn-primary:focus-visible,
+.signup-section a:focus-visible {
+  outline: 3px dashed var(--text);
+  outline-offset: 5px;
+}
+
+.signup-section .signup-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.signup-section .signup-links a {
+  white-space: nowrap;
+}
+
+@media (min-width: 576px) {
+  .signup-section .signup-links {
+    flex-direction: row;
+    gap: 1rem;
+  }
+}
+
+.btn-primary,
+.signup-section a {
+  display: inline-block;
+  position: relative;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+  padding: 13px 32px;
+  border: 1px solid #d9ceff;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #8f66f0, #5b35bd);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -4px 8px rgba(25, 8, 80, 0.5), 0 8px 22px rgba(110, 70, 220, 0.45);
+}
+
+.signup-section a:visited {
+  color: #fff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible,
+.signup-section a:hover,
+.signup-section a:focus-visible {
+  transform: translateY(-2px);
+  background: linear-gradient(180deg, #a17cff, #6a41d4);
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    inset 0 -4px 8px rgba(25, 8, 80, 0.4), 0 0 30px rgba(165, 130, 255, 0.85);
+}
+
+.btn-primary:active,
+.signup-section a:active {
+  transform: translateY(1px);
+  background: linear-gradient(180deg, #5b35bd, #7650dc);
+  color: #fff;
+  box-shadow: inset 0 4px 10px rgba(20, 5, 70, 0.65);
+}
+
+/* ==========================================================
+      11. Формы (другие страницы)
+      ========================================================== */
+
+.contact-form {
+  background-color: var(--surface);
+}
+
+.contact-form .form-control {
+  background-color: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  padding: 0.8rem;
+}
+
+.contact-form .form-control:focus {
+  border-color: var(--line);
+  box-shadow: 0 10px 28px var(--shadow);
+}
+
+.contact-form .form-control::placeholder {
+  color: var(--text-light);
+}
+
+.form-control-icon {
+  position: relative;
+}
+
+.form-control-icon .form-control {
+  height: auto;
+  padding: 0.8rem 1rem 0.8rem 2.5rem;
+  font-size: 1.05rem;
+}
+
+.form-control-icon i {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--primary);
+  pointer-events: none;
+}
+
+.form-control-icon i.textarea-icon {
+  top: 1.2rem;
+  transform: none;
+}
+
+/* ==========================================================
+      12. Выбор страны (другие страницы)
+      ========================================================== */
+
+.country-select,
+.country-dropdown .btn {
+  background-color: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 0;
+}
+
+.country-select {
+  min-width: 200px;
+  padding: 0.375rem 0.75rem;
+}
+
+.country-select option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.country-select:focus {
+  outline: none;
+  box-shadow: 0 10px 28px var(--shadow);
+}
+
+.country-dropdown .btn {
+  min-width: 250px;
+  display: flex;
+  align-items: center;
+  padding-right: 30px;
+  font-size: 1.05rem;
+}
+
+.country-dropdown .dropdown-toggle::after {
+  position: absolute;
+  right: 12px;
+}
+
+.country-dropdown .dropdown-menu {
+  width: 100%;
+  background-color: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: 0 10px 28px var(--shadow);
+  font-size: 1.25rem;
+}
+
+.dropdown-menu li a {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.country-dropdown .dropdown-item {
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 0.5rem 1rem;
+  color: var(--text);
+}
+
+.country-dropdown .dropdown-item span {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.country-dropdown .dropdown-item:hover,
+.country-dropdown .dropdown-item:focus,
+.country-dropdown .dropdown-item.active {
+  background-color: var(--bright);
+  color: var(--on-bright);
+}
+
+.country-dropdown .fi {
+  font-size: 1.2em;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================
+      13. Terms & Conditions
+      ========================================================== */
+
+.terms-section {
+  background-color: var(--background);
+}
+
+.terms-wrapper {
+  color: var(--text);
+}
+
+.terms-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.terms-intro {
+  font-size: 1.1em;
+  margin-bottom: 2rem;
+}
+
+.terms-heading {
+  color: var(--primary);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-transform: uppercase;
+  margin: 2.5rem 0 1.5rem;
+}
+
+.terms-content p {
+  margin-bottom: 1.2rem;
+}
+
+.terms-content br {
+  margin-bottom: 10px;
+}
+
+.terms-content strong {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.terms-content p strong {
+  display: inline-block;
+}
+
+.terms-content p b {
+  color: var(--primary);
+}
+
+.terms-content a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.terms-content a:hover {
+  background: var(--bright);
+  color: var(--on-bright);
+}
+
+.contact-info {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: linear-gradient(90deg, transparent, #9c7dff, transparent) top /
+      80% 1px no-repeat,
+    var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 10px 28px var(--shadow);
+}
+
+.contact-info p {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+}
+
+.contact-info p:last-child {
+  margin-bottom: 0;
+}
+
+.contact-info p:hover {
+  background: var(--surface);
+}
+
+.contact-info p::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin-right: 12px;
+  background: var(--primary);
+  flex-shrink: 0;
+}
+
+.text-muted {
+  color: var(--text-light) !important;
+}
+
+/* ==========================================================
+      14. Адаптивность и анимации
+      ========================================================== */
+
+@media (max-width: 768px) {
+  .country-dropdown .btn {
+    min-width: unset;
+  }
+
+  .device-section,
+  .countries,
+  .advantages,
+  .contact {
+    padding: 70px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
