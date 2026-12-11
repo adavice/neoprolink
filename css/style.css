@@ -267,8 +267,7 @@ header {
   margin-bottom: 4rem;
 }
 
-.countries,
-.contact {
+.countries{
   background-color: var(--background);
   background-image: linear-gradient(var(--grid) 2px, transparent 2px),
     linear-gradient(90deg, var(--grid) 2px, transparent 2px);
@@ -405,7 +404,7 @@ header {
   color: var(--accent);
 }
 
-.advantages {
+.advantages, .contact  {
   background-color: var(--surface);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
